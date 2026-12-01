@@ -1,4 +1,0 @@
-KPI,Value,Definition
-On-Time Delivery (%),65.6,Delivered on/before promised date / delivered orders × 100
-Average Lead Time (days),8.33,Mean delivered date minus order date
-Stockout Rate (%),0.2,Zero-on-hand inventory records / total inventory records × 100
