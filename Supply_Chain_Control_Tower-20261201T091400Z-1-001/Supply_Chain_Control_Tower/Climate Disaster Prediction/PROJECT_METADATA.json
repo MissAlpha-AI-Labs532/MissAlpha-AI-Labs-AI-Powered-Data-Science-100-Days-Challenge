@@ -1,0 +1,11 @@
+{
+  "project": "AI-Based Climate Disaster Prediction System",
+  "organization": "MissAlpha AI Labs",
+  "dataset_status": "Synthetic demonstration data included; replace with real documented data for research",
+  "models": [
+    "Random Forest flood baseline",
+    "Random Forest extreme-weather baseline",
+    "Optional CNN wildfire pipeline"
+  ],
+  "safety": "Research prototype only; not an official warning system"
+}
