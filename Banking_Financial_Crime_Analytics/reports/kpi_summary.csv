@@ -1,0 +1,7 @@
+KPI,Value,Definition
+Total Transactions,1820.0,Valid unique transactions
+High-Risk %,29.29,Transactions with at least one review flag / total transactions × 100
+Night Transactions,55.0,Transactions between 00:00 and 05:59
+High-Amount Transactions,35.0,"Transactions >= INR 100,000"
+Multi-Location Transactions,449.0,Transactions in same-day customer groups with 2+ locations
+Potential Structuring Transactions,22.0,Transactions in same-day groups with 3+ near-threshold amounts
