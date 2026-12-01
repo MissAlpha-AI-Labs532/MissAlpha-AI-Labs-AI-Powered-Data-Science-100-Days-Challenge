@@ -1,0 +1,31 @@
+doctor_id,specialty,shift_hours_per_day
+D001,General Medicine,8
+D002,Orthopedics,8
+D003,Pediatrics,8
+D004,Orthopedics,8
+D005,Orthopedics,8
+D006,Cardiology,8
+D007,Neurology,8
+D008,Pediatrics,8
+D009,Cardiology,8
+D010,Pediatrics,8
+D011,Orthopedics,8
+D012,Pediatrics,8
+D013,Cardiology,8
+D014,General Medicine,8
+D015,Emergency,8
+D016,Orthopedics,8
+D017,Orthopedics,8
+D018,Orthopedics,8
+D019,Cardiology,8
+D020,Neurology,8
+D021,Emergency,8
+D022,Pediatrics,8
+D023,Pediatrics,8
+D024,Emergency,8
+D025,Cardiology,8
+D026,Neurology,8
+D027,Orthopedics,8
+D028,Emergency,8
+D029,General Medicine,8
+D030,General Medicine,8

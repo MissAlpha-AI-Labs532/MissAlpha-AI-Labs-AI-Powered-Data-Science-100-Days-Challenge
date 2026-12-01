@@ -1,0 +1,5 @@
+KPI,Value,Definition
+Average Waiting Time (minutes),56.22,Mean consultation time minus arrival time
+Bed Occupancy (%),41.67,75 distinct beds occupied at 2026-10-30 12:00:00; 180-bed capacity
+ALOS (days),2.97,Mean discharge time minus arrival time
+Doctor Utilization (%),6.25,30-minute workload proxy per admission / 30 doctors × 8h × 30 days

@@ -1,0 +1,4 @@
+admission_type,avg_wait_minutes
+Emergency,56.91
+Planned,56.53
+Referral,55.15
